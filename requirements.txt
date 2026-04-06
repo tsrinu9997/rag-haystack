@@ -10,6 +10,8 @@ cohere     # For reranking
 
 # ===== Embeddings =====
 sentence-transformers
+transformers[torch,sentencepiece]
+accelerate
 fastembed
 
 # ===== Document Processing =====
@@ -46,5 +48,6 @@ requests
 jupyterlab
 ipywidgets
 notebook
+
 
 
