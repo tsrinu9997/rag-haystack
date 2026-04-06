@@ -1,4 +1,4 @@
-# Haystack AI RAG Tutorials
+# Haystack AI RAG
 
 Comprehensive guide to building Retrieval-Augmented Generation (RAG) systems with Haystack AI - from fundamentals to production-ready implementations.
 
@@ -99,8 +99,6 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-**Note:** Installation may take 5-10 minutes depending on your internet connection.
-
 ### 4. Configure Environment Variables
 
 ```bash
@@ -114,7 +112,7 @@ cp .env.example .env
 # - SERPER_API_KEY for Notebook 3 (web search)
 ```
 
-### 5. (Optional) Setup Neo4j for Notebook 4
+### 5. Setup Neo4j
 
 For GraphRAG examples in Notebook 4, you'll need Neo4j:
 
